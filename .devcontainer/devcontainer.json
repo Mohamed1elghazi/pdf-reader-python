@@ -1,0 +1,29 @@
+{
+  // Codespaces provides a consistent Linux development environment for every
+  // contributor. It keeps the app's Python dependencies separate from the host.
+  "name": "PDF Reader Development",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+
+  // Tkinter is needed for import checks and headless smoke tests. Xvfb supplies
+  // a virtual display when the app is started in the Codespace.
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3-tk xvfb && python -m pip install --upgrade pip && python -m pip install -r requirements.txt && python -m compileall -q .",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.testing.pytestEnabled": false
+      }
+    }
+  },
+
+  "remoteUser": "vscode"
+}

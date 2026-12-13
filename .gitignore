@@ -1,0 +1,24 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated application builds
+/build/
+/dist/
+*.exe
+*.log
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# User-specific reader settings
+.sumatra_pdf_reader_config.json
+
+# Local development notebook; contains machine-specific paths
+/docs/PDF_STATE_AENDERUNGEN.ipynb

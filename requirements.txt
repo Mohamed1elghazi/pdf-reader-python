@@ -1,0 +1,3 @@
+# Runtime dependencies used by the PDF reader.
+pymupdf>=1.24,<2
+Pillow>=10,<13
