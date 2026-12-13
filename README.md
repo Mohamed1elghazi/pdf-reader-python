@@ -1,6 +1,7 @@
 # PDF Reader
 
 [![CI](https://github.com/Mohamed1elghazi/pdf-reader-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohamed1elghazi/pdf-reader-python/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/Mohamed1elghazi/pdf-reader-python)](https://github.com/Mohamed1elghazi/pdf-reader-python/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A lightweight desktop PDF reader built with Python, Tkinter, PyMuPDF, and Pillow. The current interface is in German and is designed primarily for Windows.
